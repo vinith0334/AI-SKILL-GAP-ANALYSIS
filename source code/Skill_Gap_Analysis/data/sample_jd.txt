@@ -1,0 +1,17 @@
+Role: Junior Data Science & ML Intern
+
+Job Description:
+We are looking for a motivated 2nd or 3rd-year engineering student to join our Data & Analytics team as a Junior Data Science & ML Intern.
+
+Required Technical Skills:
+- Strong programming experience in Python and SQL for querying and processing datasets.
+- Hands-on experience with Data Analysis using Pandas, NumPy, and Matplotlib or Plotly.
+- Foundational knowledge of Machine Learning, Scikit-learn, and NLP (Natural Language Processing).
+- Basic familiarity with Deep Learning concepts is a plus.
+- Experience using Git and GitHub for version control.
+- Ability to build simple dashboards using Streamlit.
+
+Required Soft Skills:
+- Good Communication skills to explain findings clearly to team members.
+- Strong Problem Solving and Critical Thinking mindset.
+- Ability to work well in Teamwork environments.

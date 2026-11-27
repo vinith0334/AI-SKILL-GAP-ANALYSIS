@@ -1,0 +1,12 @@
+Job Title: Junior Data Science & Python Intern
+
+We are looking for a motivated 2nd/3rd-year engineering student or fresher to join our Data Science team.
+
+Required Skills & Qualifications:
+- Strong programming knowledge in Python and SQL.
+- Hands-on experience with Data Analysis using Pandas and NumPy.
+- Familiarity with Machine Learning, Scikit-learn, and NLP concepts such as TF-IDF.
+- Ability to create charts using Data Visualization tools like Plotly or Matplotlib.
+- Good understanding of Statistics and Problem Solving.
+- Version control experience using Git and GitHub.
+- Strong Communication and Teamwork skills to present findings clearly.
